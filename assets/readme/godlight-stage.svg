@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" role="img" aria-labelledby="gl-title gl-desc">
+  <title id="gl-title">GodLight 神光四层光学舞台与彗星进度条结构图</title>
+  <desc id="gl-desc">静态架构示意图：展示全彩封面采样底色、斜向 Livehouse 光柱、活字散落歌词层以及底部彗星渐变进度条的层级关系。</desc>
+  <defs>
+    <linearGradient id="glBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090d" />
+      <stop offset="100%" stop-color="#140c12" />
+    </linearGradient>
+    <linearGradient id="glComet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#da5597" />
+      <stop offset="72%" stop-color="#fda4af" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .mono { font-family: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="1200" height="360" rx="20" fill="url(#glBg)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="19.5" fill="none" stroke="#24242e" stroke-width="1.5" />
+
+  <!-- Header -->
+  <text x="48" y="44" class="mono" font-size="16" font-weight="600" fill="#da5597" letter-spacing="1.2">GODLIGHT</text>
+  <text x="158" y="44" class="sans" font-size="20" font-weight="700" fill="#f4f4f6">四层光学渲染栈与彗星进度条结构</text>
+
+  <!-- 4 Optical Cards -->
+  <g>
+    <rect x="48" y="76" width="260" height="172" rx="16" fill="#171219" stroke="#da5597" stroke-opacity="0.45" stroke-width="1.5" />
+    <text x="72" y="114" class="mono" font-size="16" font-weight="700" fill="#f9a8d4">LAYER 01</text>
+    <text x="72" y="150" class="sans" font-size="21" font-weight="700" fill="#f4f4f6">全彩封面融合</text>
+    <text x="72" y="186" class="sans" font-size="18" fill="#b4b4be">ColorThief 取色</text>
+    <text x="72" y="216" class="sans" font-size="18" fill="#b4b4be">同色系柔焦与暗角</text>
+  </g>
+
+  <g>
+    <rect x="330" y="76" width="260" height="172" rx="16" fill="#15131c" stroke="#2e2e3d" stroke-width="1.5" />
+    <text x="354" y="114" class="mono" font-size="16" font-weight="700" fill="#f9a8d4">LAYER 02</text>
+    <text x="354" y="150" class="sans" font-size="21" font-weight="700" fill="#f4f4f6">Livehouse 追光</text>
+    <text x="354" y="186" class="sans" font-size="18" fill="#b4b4be">斜向半透明光束</text>
+    <text x="354" y="216" class="sans" font-size="18" fill="#b4b4be">呼吸浮尘粒子微光</text>
+  </g>
+
+  <g>
+    <rect x="612" y="76" width="260" height="172" rx="16" fill="#15131c" stroke="#2e2e3d" stroke-width="1.5" />
+    <text x="636" y="114" class="mono" font-size="16" font-weight="700" fill="#f9a8d4">LAYER 03</text>
+    <text x="636" y="150" class="sans" font-size="21" font-weight="700" fill="#f4f4f6">单句活字排版</text>
+    <text x="636" y="186" class="sans" font-size="18" fill="#b4b4be">无重影均匀字号</text>
+    <text x="636" y="216" class="sans" font-size="18" fill="#b4b4be">词组散落与双语译文</text>
+  </g>
+
+  <g>
+    <rect x="894" y="76" width="258" height="172" rx="16" fill="#15131c" stroke="#2e2e3d" stroke-width="1.5" />
+    <text x="918" y="114" class="mono" font-size="16" font-weight="700" fill="#f9a8d4">LAYER 04</text>
+    <text x="918" y="150" class="sans" font-size="21" font-weight="700" fill="#f4f4f6">自适应极简控台</text>
+    <text x="918" y="186" class="sans" font-size="18" fill="#b4b4be">3 秒无操作自动隐去</text>
+    <text x="918" y="216" class="sans" font-size="18" fill="#b4b4be">桌面端与移动端同步</text>
+  </g>
+
+  <!-- Bottom CometProgressBar + Static Volume Accent Strip -->
+  <rect x="48" y="268" width="1104" height="64" rx="14" fill="#121218" stroke="#2a2a36" stroke-width="1.2" />
+  <text x="72" y="306" class="sans" font-size="18" font-weight="700" fill="#f4f4f6">CometProgressBar</text>
+  <rect x="272" y="297.5" width="540" height="5" rx="2.5" fill="#ffffff" fill-opacity="0.18" />
+  <rect x="272" y="297.5" width="350" height="5" rx="2.5" fill="url(#glComet)" />
+  <rect x="610" y="297" width="12" height="6" rx="3" fill="#ffffff" />
+  <text x="844" y="306" class="sans" font-size="18" font-weight="500" fill="#b4b4be">无圆点高光尾迹 · 主色音量条</text>
+</svg>

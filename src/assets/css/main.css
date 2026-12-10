@@ -1,0 +1,226 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+	* {
+		-webkit-user-select: none;
+		-moz-user-select: none;
+		-ms-user-select: none;
+		user-select: none;
+	}
+
+	:root {
+		--background: 0 0% 4%;
+		--foreground: 0 0% 100%;
+
+		--card: 0 0% 100%;
+		--card-foreground: 240 10% 3.9%;
+
+		--popover: 0 0% 100%;
+		--popover-foreground: 240 10% 3.9%;
+
+		--primary: 0 0% 100%;
+		--primary-foreground: 0 0% 0%;
+
+		--secondary: 240 4.8% 95.9%;
+		--secondary-foreground: 240 5.9% 10%;
+
+		--muted: 240 4.8% 95.9%;
+		--muted-foreground: 240 3.8% 46.1%;
+
+		--accent: 240 4.8% 95.9%;
+		--accent-foreground: 240 5.9% 10%;
+
+		--destructive: 0 84.2% 60.2%;
+		--destructive-foreground: 0 0% 98%;
+
+		--border: 240 5.9% 90%;
+		--input: 240 5.9% 90%;
+		--ring: 0 0% 100%;
+		--radius: 0.5rem;
+
+		/* 设置字体 */
+		font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB',
+			'Microsoft YaHei', sans-serif;
+	}
+
+	.dark {
+		--background: 0 0% 4%;
+		--foreground: 0 0% 100%;
+
+		--card: 24 9.8% 10%;
+		--card-foreground: 0 0% 95%;
+
+		--popover: 0 0% 9%;
+		--popover-foreground: 0 0% 95%;
+
+		--primary: 0 0% 100%;
+		--primary-foreground: 0 0% 0%;
+
+		--secondary: 240 3.7% 15.9%;
+		--secondary-foreground: 0 0% 98%;
+
+		--muted: 0 0% 15%;
+		--muted-foreground: 240 5% 64.9%;
+
+		--accent: 12 6.5% 15.1%;
+		--accent-foreground: 0 0% 98%;
+
+		--destructive: 0 62.8% 30.6%;
+		--destructive-foreground: 0 85.7% 97.3%;
+
+		--border: 240 3.7% 15.9%;
+		--input: 240 3.7% 15.9%;
+		--ring: 0 0% 100%;
+
+		/* 桌面端暗色单色语义令牌 */
+		--surface-canvas: #070709;
+		--surface-rail: #0b0b0f;
+		--surface-card: #121216;
+		--surface-card-hover: #18181e;
+		--surface-chrome: rgba(10, 10, 14, 0.9);
+		--ink-primary: #f4f4f6;
+		--ink-secondary: #a1a1aa;
+		--ink-muted: #71717a;
+		--line-subtle: rgba(255, 255, 255, 0.08);
+		--line-strong: rgba(255, 255, 255, 0.22);
+		--focus-ring: #f4f4f6;
+	}
+
+	/* 标题使用 Outfit 字体 */
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6 {
+		font-family: 'Outfit', sans-serif;
+	}
+}
+@layer base {
+	* {
+		@apply border-border;
+	}
+	body {
+		@apply bg-background text-foreground;
+	}
+}
+
+/* 为特定元素设置字体 */
+.album-title {
+	font-family: 'Outfit', sans-serif;
+}
+
+.player-text {
+	font-family: 'Inter', sans-serif;
+}
+
+/* 定义字体 */
+@font-face {
+	font-family: 'Inter';
+	src: url('@/assets/fonts/Inter-Regular.woff2') format('woff2');
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Inter';
+	src: url('@/assets/fonts/Inter-Medium.woff2') format('woff2');
+	font-weight: 500;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Inter';
+	src: url('@/assets/fonts/Inter-SemiBold.woff2') format('woff2');
+	font-weight: 600;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Inter';
+	src: url('@/assets/fonts/Inter-Bold.woff2') format('woff2');
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Outfit';
+	src: url('@/assets/fonts/Outfit-Regular.woff2') format('woff2');
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Outfit';
+	src: url('@/assets/fonts/Outfit-Medium.woff2') format('woff2');
+	font-weight: 500;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Outfit';
+	src: url('@/assets/fonts/Outfit-SemiBold.woff2') format('woff2');
+	font-weight: 600;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Outfit';
+	src: url('@/assets/fonts/Outfit-Bold.woff2') format('woff2');
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}
+
+/* 移除 Google Fonts 导入 */
+/* 其他 CSS 保持不变 */
+
+/* 添加歌词专用样式 */
+.lyrics-line {
+	@apply transition-all duration-300;
+	font-weight: 400;
+}
+
+.lyrics-line.active {
+	font-weight: 600;
+	@apply text-white;
+}
+
+/* 中文歌词特殊处理 */
+.lyrics-line-cn {
+	font-weight: 400;
+	letter-spacing: 0.02em;
+}
+
+.lyrics-line-cn.active {
+	font-weight: 500;
+}
+
+/* 桌面端无障碍聚焦与系统降级支持 */
+.desktop-focus:focus-visible {
+	outline: 2px solid var(--focus-ring);
+	outline-offset: 2px;
+}
+
+@media (prefers-reduced-transparency: reduce) {
+	.surface-chrome-blur {
+		backdrop-filter: none !important;
+		-webkit-backdrop-filter: none !important;
+		background-color: #0e0e13 !important;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.motion-reduce-none {
+		transition: none !important;
+		animation: none !important;
+	}
+}

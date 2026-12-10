@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="100%" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">PoTunes Desktop (破破) v2.2.1 — 暗黑美学桌面与移动端音乐播放器</title>
+  <desc id="hero-desc">PoTunes Desktop 主视觉横幅：展示 Vue 3 + Electron 26 跨端播放器、macOS 系统菜单栏独立播控、神光四层光影歌词舞台及彗星渐变进度条。</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070709" />
+      <stop offset="55%" stop-color="#0d0b11" />
+      <stop offset="100%" stop-color="#140c14" />
+    </linearGradient>
+    <radialGradient id="ambientMagenta" cx="76%" cy="52%" r="48%">
+      <stop offset="0%" stop-color="#da5597" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#be185d" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#070709" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="stageCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4c161f" />
+      <stop offset="50%" stop-color="#6e2028" />
+      <stop offset="100%" stop-color="#2c1018" />
+    </linearGradient>
+    <linearGradient id="beamGrad1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff1f2" stop-opacity="0.26" />
+      <stop offset="55%" stop-color="#fda4af" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#fb7185" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="beamGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffe4e6" stop-opacity="0.20" />
+      <stop offset="65%" stop-color="#fda4af" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="cometFill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e11d48" />
+      <stop offset="68%" stop-color="#fda4af" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+    <radialGradient id="cometHeadGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="45%" stop-color="#fda4af" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#fda4af" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="stageClip">
+      <rect x="652" y="96" width="492" height="268" rx="20" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .mono { font-family: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <!-- Base Canvas -->
+  <rect x="0" y="0" width="1200" height="400" rx="22" fill="url(#bgGrad)" />
+  <rect x="0" y="0" width="1200" height="400" rx="22" fill="url(#ambientMagenta)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="21.5" fill="none" stroke="#24242e" stroke-width="1.5" />
+
+  <!-- Subtle Grid Texture Accent (right horizon) -->
+  <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
+    <line x1="628" y1="24" x2="628" y2="376" />
+  </g>
+
+  <!-- Left Content Column -->
+  <!-- Version / Platform Tag -->
+  <rect x="54" y="42" width="328" height="36" rx="18" fill="#18151d" stroke="#da5597" stroke-opacity="0.45" stroke-width="1.2" />
+  <circle cx="75" cy="60" r="4.5" fill="#da5597" />
+  <text x="90" y="66" class="mono" font-size="16" font-weight="600" fill="#f9a8d4" letter-spacing="0.6">POTUNES · V2.2.1 · ELECTRON</text>
+
+  <!-- Hero Title -->
+  <text x="54" y="148" class="sans" font-size="58" font-weight="800" fill="#f4f4f6" letter-spacing="-1">破破 · PoTunes</text>
+
+  <!-- Value Proposition -->
+  <text x="54" y="196" class="sans" font-size="24" font-weight="600" fill="#e4e4ec">暗黑美学桌面端与移动端音乐播放器</text>
+  <text x="54" y="236" class="sans" font-size="19" fill="#a1a1aa">精选曲库 · 网易云音乐联动 · 神光光学歌词舞台 · 菜单栏播控</text>
+
+  <!-- Feature Pills -->
+  <g class="sans" font-size="18" font-weight="600">
+    <rect x="54" y="282" width="156" height="42" rx="12" fill="#13131a" stroke="#2c2c38" stroke-width="1.2" />
+    <text x="132" y="309" text-anchor="middle" fill="#f4f4f6">Electron 26</text>
+
+    <rect x="224" y="282" width="156" height="42" rx="12" fill="#13131a" stroke="#2c2c38" stroke-width="1.2" />
+    <text x="302" y="309" text-anchor="middle" fill="#f9a8d4">神光动效歌词</text>
+
+    <rect x="394" y="282" width="160" height="42" rx="12" fill="#13131a" stroke="#2c2c38" stroke-width="1.2" />
+    <text x="474" y="309" text-anchor="middle" fill="#f4f4f6">Vue 3 + Web</text>
+  </g>
+
+  <text x="54" y="362" class="mono" font-size="16" fill="#71717a">Vue 3.3 · TypeScript · Pinia · Tailwind CSS · ColorThief</text>
+
+  <!-- Right Native Mockup: macOS MenuBar Tray + GodLight Stage Card -->
+  <!-- 1. Floating macOS MenuBar Tray Widget -->
+  <rect x="688" y="36" width="456" height="44" rx="14" fill="#14141a" stroke="#2e2e3a" stroke-width="1.2" />
+  <circle cx="712" cy="58" r="5" fill="#da5597" />
+  <text x="728" y="64" class="sans" font-size="17" font-weight="600" fill="#f4f4f6">Home (feat. Hikaru Utada)</text>
+  <!-- Tray Playback Buttons -->
+  <g fill="#e4e4ec">
+    <polygon points="1038,52 1038,64 1029,58" />
+    <rect x="1026" y="52" width="2.5" height="12" rx="1" />
+    <circle cx="1072" cy="58" r="13" fill="#da5597" fill-opacity="0.22" />
+    <rect x="1067" y="52" width="3.5" height="12" rx="1.2" fill="#f9a8d4" />
+    <rect x="1073.5" y="52" width="3.5" height="12" rx="1.2" fill="#f9a8d4" />
+    <polygon points="1104,52 1104,64 1113,58" />
+    <rect x="1113.5" y="52" width="2.5" height="12" rx="1" />
+  </g>
+
+  <!-- 2. GodLight Stage Preview Card -->
+  <g clip-path="url(#stageClip)">
+    <rect x="652" y="96" width="492" height="268" rx="20" fill="url(#stageCardBg)" />
+
+    <!-- Diagonal GodLight Optical Beams -->
+    <polygon points="730,86 855,86 965,374 795,374" fill="url(#beamGrad1)" />
+    <polygon points="945,86 1055,86 1115,374 960,374" fill="url(#beamGrad2)" />
+
+    <!-- Subtle Soft Bokeh Particles -->
+    <circle cx="722" cy="146" r="3" fill="#ffffff" fill-opacity="0.35" />
+    <circle cx="1068" cy="176" r="2.5" fill="#ffe4e6" fill-opacity="0.45" />
+    <circle cx="812" cy="296" r="2" fill="#ffffff" fill-opacity="0.28" />
+    <circle cx="1018" cy="264" r="3.5" fill="#fda4af" fill-opacity="0.30" />
+
+    <!-- Top-Right Mode Switch Chip -->
+    <rect x="1008" y="114" width="118" height="30" rx="15" fill="#ffffff" fill-opacity="0.14" stroke="#fda4af" stroke-opacity="0.45" stroke-width="1" />
+    <text x="1067" y="135" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#ffffff">✦ 神光模式</text>
+
+    <!-- Center Kinetic Lyric Typography -->
+    <text x="898" y="205" text-anchor="middle" class="sans" font-size="34" font-weight="800" fill="#ffffff" letter-spacing="-0.5">You're the one who</text>
+    <text x="898" y="246" text-anchor="middle" class="sans" font-size="34" font-weight="800" fill="#ffffff" letter-spacing="-0.5">makes this house a home</text>
+    <text x="898" y="280" text-anchor="middle" class="sans" font-size="18" font-weight="500" fill="#ffe4e6" fill-opacity="0.88">只有你才能让这栋房子变成温暖的家</text>
+
+    <!-- Bottom CometProgressBar (no knob) + Static Volume Bar -->
+    <rect x="684" y="318" width="428" height="4" rx="2" fill="#ffffff" fill-opacity="0.20" />
+    <rect x="684" y="318" width="224" height="4" rx="2" fill="url(#cometFill)" />
+    <ellipse cx="905" cy="320" rx="10" ry="3.5" fill="url(#cometHeadGlow)" />
+    <rect x="898" y="318" width="10" height="4" rx="2" fill="#ffffff" />
+
+    <!-- Bottom Labels & Static Volume Strip -->
+    <text x="684" y="346" class="sans" font-size="16" font-weight="600" fill="#ffffff" fill-opacity="0.9">Home · 0:59</text>
+    <!-- Static Accent Volume Bar (no thumb, no animation) -->
+    <rect x="1038" y="339" width="74" height="4.5" rx="2.25" fill="#ffffff" fill-opacity="0.22" />
+    <rect x="1038" y="339" width="52" height="4.5" rx="2.25" fill="#fda4af" />
+  </g>
+  <rect x="652.75" y="96.75" width="490.5" height="266.5" rx="19.5" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1.5" />
+</svg>

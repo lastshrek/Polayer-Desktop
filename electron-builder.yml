@@ -1,0 +1,54 @@
+appId: com.potunes.desktop
+productName: 破破
+directories:
+  output: release
+  buildResources: build/icons
+files:
+  - "dist/**/*"
+  - "dist-electron/**/*"
+extraResources:
+  - from: "src/assets"
+    to: "dist/assets"
+    filter:
+      - "**/*"
+  - from: "src/assets/images/menubar"
+    to: "dist/assets/menubar"
+asar: true
+compression: maximum
+removePackageScripts: true
+removePackageKeywords: true
+win:
+  icon: build/icons/icon.ico
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: zip
+      arch:
+        - x64
+  artifactName: "${productName}-${version}-${arch}.${ext}"
+mac:
+  icon: build/icons/icon.icns
+  artifactName: "${productName}-${version}-${arch}.${ext}"
+  target:
+    - target: dmg
+      arch:
+        - arm64
+        - x64
+    - target: zip
+      arch:
+        - arm64
+        - x64
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: "破破"
+  installerIcon: build/icons/icon.ico
+  uninstallerIcon: build/icons/icon.ico
+# 发布更新配置请在私有构建环境中通过 electron-builder.local.yml 传入
+# publish:
+#   provider: generic
+#   url: https://your-updater-domain.example.com/updates
+#   channel: latest

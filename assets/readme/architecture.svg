@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%" role="img" aria-labelledby="arch-title arch-desc">
+  <title id="arch-title">PoTunes Desktop 系统架构概览</title>
+  <desc id="arch-desc">展示渲染进程（Vue 3、Pinia、神光光学舞台与彗星进度条）、Preload IPC 通信桥接与 Electron 26 主进程（托盘播控、系统歌词、快捷键与更新）的三层交互结构。</desc>
+  <defs>
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090d" />
+      <stop offset="100%" stop-color="#111018" />
+    </linearGradient>
+    <marker id="arrowAccent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#da5597" />
+    </marker>
+    <marker id="arrowMuted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#71717a" />
+    </marker>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .mono { font-family: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="1200" height="340" rx="20" fill="url(#archBg)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="19.5" fill="none" stroke="#24242e" stroke-width="1.5" />
+
+  <!-- Top Header -->
+  <text x="48" y="44" class="mono" font-size="16" font-weight="600" fill="#da5597" letter-spacing="1.2">ARCHITECTURE</text>
+  <text x="206" y="44" class="sans" font-size="20" font-weight="700" fill="#f4f4f6">渲染进程 · IPC 桥接 · Electron 主进程</text>
+
+  <!-- Column 1: Renderer Process -->
+  <rect x="44" y="72" width="384" height="236" rx="16" fill="#13131a" stroke="#da5597" stroke-opacity="0.45" stroke-width="1.5" />
+  <text x="68" y="108" class="sans" font-size="21" font-weight="700" fill="#f4f4f6">Renderer · Vue 3 / Web</text>
+
+  <rect x="64" y="128" width="344" height="46" rx="10" fill="#1b1b24" stroke="#2b2b38" stroke-width="1" />
+  <text x="236" y="157" text-anchor="middle" class="sans" font-size="18" font-weight="500" fill="#e4e4ec">Pinia 状态 · Router · 音频引擎</text>
+
+  <rect x="64" y="186" width="344" height="46" rx="10" fill="#1b1b24" stroke="#2b2b38" stroke-width="1" />
+  <text x="236" y="215" text-anchor="middle" class="sans" font-size="18" font-weight="500" fill="#f9a8d4">GodLight 四层光学与活字引擎</text>
+
+  <rect x="64" y="244" width="344" height="46" rx="10" fill="#1b1b24" stroke="#2b2b38" stroke-width="1" />
+  <text x="236" y="273" text-anchor="middle" class="sans" font-size="18" font-weight="500" fill="#e4e4ec">CometProgressBar · ColorThief</text>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="430" y1="166" x2="464" y2="166" stroke="#da5597" stroke-width="2" marker-end="url(#arrowAccent)" />
+  <line x1="464" y1="214" x2="430" y2="214" stroke="#71717a" stroke-width="2" marker-end="url(#arrowMuted)" />
+
+  <!-- Column 2: IPC Bridge -->
+  <rect x="468" y="102" width="264" height="176" rx="16" fill="#14131c" stroke="#2d2d3b" stroke-width="1.5" />
+  <text x="600" y="138" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#f9a8d4">Preload IPC Bridge</text>
+
+  <rect x="488" y="158" width="224" height="44" rx="10" fill="#1b1b24" stroke="#2b2b38" stroke-width="1" />
+  <text x="600" y="186" text-anchor="middle" class="sans" font-size="18" font-weight="500" fill="#e4e4ec">播控与歌词实时同步</text>
+
+  <rect x="488" y="214" width="224" height="44" rx="10" fill="#1b1b24" stroke="#2b2b38" stroke-width="1" />
+  <text x="600" y="242" text-anchor="middle" class="sans" font-size="18" font-weight="500" fill="#e4e4ec">窗口与快捷键消息通道</text>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="734" y1="166" x2="768" y2="166" stroke="#da5597" stroke-width="2" marker-end="url(#arrowAccent)" />
+  <line x1="768" y1="214" x2="734" y2="214" stroke="#71717a" stroke-width="2" marker-end="url(#arrowMuted)" />
+
+  <!-- Column 3: Electron Main Process -->
+  <rect x="772" y="72" width="384" height="236" rx="16" fill="#13131a" stroke="#2d2d3b" stroke-width="1.5" />
+  <text x="796" y="108" class="sans" font-size="21" font-weight="700" fill="#f4f4f6">Electron 26 · Main 主进程</text>
+
+  <rect x="792" y="128" width="344" height="46" rx="10" fill="#1b1b24" stroke="#2b2b38" stroke-width="1" />
+  <text x="964" y="157" text-anchor="middle" class="sans" font-size="18" font-weight="500" fill="#e4e4ec">系统菜单栏 Tray 独立播控</text>
+
+  <rect x="792" y="186" width="344" height="46" rx="10" fill="#1b1b24" stroke="#2b2b38" stroke-width="1" />
+  <text x="964" y="215" text-anchor="middle" class="sans" font-size="18" font-weight="500" fill="#e4e4ec">状态栏动态实时歌词显示</text>
+
+  <rect x="792" y="244" width="344" height="46" rx="10" fill="#1b1b24" stroke="#2b2b38" stroke-width="1" />
+  <text x="964" y="273" text-anchor="middle" class="sans" font-size="18" font-weight="500" fill="#e4e4ec">无边框窗口 · 自动更新机制</text>
+</svg>
